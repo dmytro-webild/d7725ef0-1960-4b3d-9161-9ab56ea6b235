@@ -165,7 +165,7 @@ export default function LandingPage() {
       textboxLayout="split-description"
       useInvertedBackground={false}
       faqs={[
-        { id: "1", title: "How do you measure success?", content: "We track key performance metrics specific to your industry, focused heavily on ROI and user acquisition cost." },
+        { id: "1", title: "How do you measure success?", content: "We drive measurable ROI by optimizing metrics specific to your industry and user acquisition costs." },
         { id: "2", title: "Can you handle enterprise clients?", content: "Absolutely, our infrastructure is built for high-scale enterprise requirements and large product teams." },
         { id: "3", title: "Do you offer custom integrations?", content: "Yes, we integrate seamlessly with your existing stack, including major CRM and analytics platforms." },
         { id: "4", title: "What is the typical ramp-up period?", content: "We begin with a 2-week discovery and audit phase, followed by immediate execution and optimization." },
