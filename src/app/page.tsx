@@ -170,6 +170,9 @@ export default function LandingPage() {
         { id: "3", title: "Do you offer custom integrations?", content: "Yes, we integrate seamlessly with your existing stack, including major CRM and analytics platforms." },
         { id: "4", title: "What is the typical ramp-up period?", content: "We begin with a 2-week discovery and audit phase, followed by immediate execution and optimization." },
       ]}
+      buttons={[
+        { text: "Still Have Questions? Contact Us", href: "#contact" }
+      ]}
       title="Commonly Asked Questions"
       description="Everything you need to know about partnering with our digital marketing studio."
       faqsAnimation="slide-up"
